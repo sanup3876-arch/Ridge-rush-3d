@@ -1,7 +1,7 @@
 {
-  "appName": "ridge rush 3d",
-  "packageId": "com.Anupstha.colorsortRidgerush3d",
-  "versionCode": 1,
+  "appName": "Ridge Rush 3D",
+"packageId": "com.anupstha.ridgerush3d",
+"versionCode": 2,
   "versionName": "1.0.0",
   "backgroundColor": "#0E1330",
   "privacyUrl": "",
